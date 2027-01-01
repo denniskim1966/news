@@ -467,3 +467,138 @@ figcaption { font-size: 12.5px; color: var(--muted); margin-top: 8px; line-heigh
   .site-nav, .topbar, .search-overlay, .cta-box, .deadline-strip { display: none !important; }
   body { background: #fff; }
 }
+
+/* ==========================================================================
+   제2호 개편 — Xentra 로고 마스트헤드 · 6개 기둥 · 3줄 요약 · 주말 라이프
+   ========================================================================== */
+.masthead-lockup { display: flex; justify-content: center; margin: 14px 0 4px; }
+.masthead-xentra { height: clamp(32px, 5.6vw, 52px); width: auto; }
+.masthead-schedule { margin: 8px 0 0; font-size: 13.5px; letter-spacing: .07em; color: var(--navy); font-weight: 700; }
+.masthead-schedule::before, .masthead-schedule::after { content: "—"; color: var(--gold); margin: 0 8px; font-weight: 400; }
+
+.brand-compact { flex-direction: row; align-items: center; gap: 10px; }
+.brand-mark { height: 34px; width: auto; flex: 0 0 auto; }
+.brand-text { display: flex; flex-direction: column; gap: 2px; }
+
+.nav-about { margin-left: auto; font-size: 14px; font-weight: 600; padding: 9px 10px; border-radius: 8px; color: var(--ink); white-space: nowrap; letter-spacing: -0.015em; }
+.nav-about:hover { background: var(--paper-2); color: var(--navy); }
+.nav-about.active { color: var(--navy); background: var(--gold-pale); box-shadow: inset 0 -2px 0 var(--gold); }
+.nav-about + .search-open-btn { margin-left: 6px; }
+
+.panel-quick { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+.panel-quick a { font-size: 12.5px; font-weight: 700; color: var(--navy); background: var(--paper-2); border: 1px solid var(--rule); border-radius: 999px; padding: 5px 11px; }
+.panel-quick a:hover { border-color: var(--gold); color: var(--gold); }
+
+/* 1면 3줄 핵심 요약 + 이번 주 CEO 액션 */
+.lede-brief { background: linear-gradient(180deg, #FFFDF8, #F8F1E1); border: 1px solid var(--gold-soft); border-left: 5px solid var(--gold); border-radius: 0 14px 14px 0; padding: 16px 20px 14px; margin: 16px 0 14px; }
+.lb-head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.lb-k { font-size: 12.5px; font-weight: 800; letter-spacing: .08em; color: #fff; background: var(--gold); padding: 2px 10px; border-radius: 999px; }
+.lb-sub { font-size: 12px; color: var(--muted); }
+.lb-list { list-style: none; margin: 0; padding: 0; counter-reset: lb; }
+.lb-list li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; padding: 7px 0; border-top: 1px dashed var(--rule); font-size: 15px; line-height: 1.65; color: var(--ink-soft); counter-increment: lb; }
+.lb-list li:first-child { border-top: 0; }
+.lb-list li::before { content: counter(lb); font-family: var(--serif); font-weight: 800; color: var(--gold); font-size: 1.05rem; line-height: 1.55; }
+.lb-list li > span { display: block; min-width: 0; }
+.lb-list li b { color: var(--navy); margin-right: 6px; }
+.lb-action { margin: 8px 0 0; padding: 10px 13px; background: var(--navy); color: #fff; border-radius: 10px; font-size: 14px; line-height: 1.65; }
+.lb-action span { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .06em; color: #EBCB8E; margin-right: 8px; }
+
+/* 주말 쉼표 · CEO 라이프 */
+.weekend-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.weekend-card { background: var(--white); border: 1px solid var(--rule); border-top: 4px solid var(--gold); border-radius: 4px 4px 14px 14px; padding: 20px 22px 18px; display: flex; flex-direction: column; gap: 8px; }
+.wk-tag { align-self: flex-start; font-size: 11.5px; font-weight: 800; letter-spacing: .05em; color: #6E5320; background: var(--gold-pale); border: 1px solid var(--gold-soft); border-radius: 999px; padding: 2px 10px; }
+.weekend-card h3 { font-family: var(--serif); font-size: 1.2rem; margin: 0; color: var(--navy); line-height: 1.4; letter-spacing: -0.02em; }
+.weekend-card p { margin: 0; font-size: 14.5px; color: var(--ink-soft); line-height: 1.72; }
+.wk-note { display: block; margin-top: auto; padding-top: 6px; font-size: 12px; color: var(--muted); letter-spacing: .02em; }
+.weekend-note { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); }
+
+/* 감성·옛추억 / 그 시절 한 장의 기억 */
+.memory-spot { border-top: 4px solid var(--gold); }
+.memory-q { font-family: var(--serif); font-size: 1.04rem !important; color: var(--navy) !important; background: var(--gold-pale); border-radius: 10px; padding: 10px 14px; line-height: 1.6; }
+.section-note { margin-top: 10px; font-size: 12px; color: var(--muted); }
+.memory-article { max-width: 860px; margin: 0 auto; padding-top: 34px; text-align: center; }
+.memory-article .breadcrumb { justify-content: center; }
+.memory-article .byline { justify-content: center; margin-bottom: 4px; }
+.memory-article h1 { font-family: var(--serif); font-weight: 900; font-size: clamp(1.8rem, 4.3vw, 2.6rem); line-height: 1.35; color: var(--navy); margin: 10px 0 14px; letter-spacing: -0.025em; }
+.memory-photo { margin: 26px 0 8px; }
+.memory-photo .img-wrap { border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+.memory-photo img { width: 100%; height: auto; }
+.memory-photo figcaption { font-size: 12px; color: var(--muted); margin-top: 8px; line-height: 1.55; }
+.memory-lines { margin: 38px auto 32px; max-width: 640px; font-family: var(--serif); font-size: clamp(1.06rem, 2vw, 1.28rem); line-height: 2.05; color: var(--ink); letter-spacing: -0.01em; }
+.memory-lines p { margin: 0 0 28px; }
+.memory-lines p:last-child { margin-bottom: 0; }
+.memory-ask { max-width: 640px; margin: 0 auto 32px; background: var(--gold-pale); border: 1px solid var(--gold-soft); border-radius: 14px; padding: 20px 22px; }
+.memory-ask .mq-k { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .1em; color: #fff; background: var(--gold); padding: 2px 11px; border-radius: 999px; margin-bottom: 8px; }
+.memory-ask p { margin: 0; font-family: var(--serif); font-size: clamp(1.05rem, 2vw, 1.22rem); color: var(--navy); line-height: 1.6; }
+.memory-share { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 0 0 34px; }
+.memory-source { text-align: left; background: var(--white); border: 1px solid var(--rule); border-radius: 12px; padding: 16px 20px; font-size: 13px; color: var(--ink-soft); line-height: 1.75; }
+.memory-source h4 { margin: 0 0 4px; font-size: 12px; letter-spacing: .08em; color: var(--gold); }
+.memory-source p { margin: 0 0 6px; }
+
+/* 리스크관리 */
+.risk-card h3 { font-family: var(--serif); font-size: 1.2rem; margin: 6px 0 8px; color: var(--navy); line-height: 1.45; letter-spacing: -0.02em; }
+.risk-card p, .risk-wide p { font-size: 15px; color: var(--ink-soft); line-height: 1.8; margin: 0 0 10px; }
+.risk-wide { margin-top: 18px; }
+.risk-wide h3 { font-family: var(--serif); font-size: 1.26rem; margin: 6px 0 10px; color: var(--navy); line-height: 1.45; letter-spacing: -0.02em; }
+.risk-source { font-size: 12.5px !important; color: var(--muted) !important; margin-top: 8px !important; }
+.risk-q { border-top: 4px solid var(--navy); }
+.risk-q h2 { margin: 6px 0 12px; }
+.risk-questions { list-style: none; margin: 0; padding: 0; }
+.risk-questions li { display: grid; grid-template-columns: 40px 1fr; gap: 12px; padding: 13px 0; border-top: 1px solid var(--rule); font-size: 15.5px; color: var(--ink-soft); line-height: 1.75; }
+.risk-questions li:first-child { border-top: 0; }
+.risk-questions .qi { font-family: var(--serif); font-weight: 800; color: var(--gold); font-size: 1.1rem; }
+.risk-questions b { color: var(--navy); margin-right: 6px; }
+
+/* 역사이야기 */
+.history-card h3 { font-family: var(--serif); font-size: 1.16rem; margin: 6px 0 8px; color: var(--navy); line-height: 1.4; }
+.history-card p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.75; }
+.history-essay { max-width: 820px; margin: 0 auto; background: var(--white); border: 1px solid var(--rule); border-radius: 16px; padding: 30px 34px; }
+.weekly-notice strong { color: var(--navy); }
+
+@media (max-width: 1024px) {
+  .nav-links a, .nav-links button.nav-btn { padding: 9px 8px; font-size: 13.5px; }
+  .nav-about { font-size: 13.5px; padding: 9px 8px; }
+}
+@media (max-width: 900px) {
+  .weekend-grid { grid-template-columns: 1fr; }
+  .nav-about { display: none; }
+  .nav-about + .search-open-btn { margin-left: auto; }
+  .masthead-schedule { font-size: 12.5px; }
+  .history-essay { padding: 22px 18px; }
+}
+@media (max-width: 560px) {
+  .lede-brief { padding: 14px 14px 12px; }
+  .lb-list li { grid-template-columns: 22px 1fr; font-size: 14.5px; }
+  .brand-mark { height: 28px; }
+  .brand-compact .en { font-size: 1.12rem; }
+  .nav-brand { font-size: .96rem; }
+  .memory-article { padding-top: 22px; }
+  .memory-lines { margin: 28px auto 24px; }
+  .risk-questions li { grid-template-columns: 32px 1fr; font-size: 15px; }
+}
+
+/* ---------- 제2호 마스트헤드 — Xentra 오리지널 로열블루 + 포인트 레드 ---------- */
+:root { --royal: #0D47A1; --royal-deep: #00429E; --xred: #DC2626; }
+.masthead-brandrow { display: flex; align-items: center; justify-content: center; gap: clamp(10px, 1.8vw, 22px); margin: 10px 0 2px; flex-wrap: nowrap; }
+.masthead-symbol { height: clamp(40px, 5.6vw, 76px); width: auto; flex: 0 0 auto; }
+.masthead-home .masthead-title { font-family: var(--serif); font-weight: 900; font-size: clamp(1.9rem, 5.6vw, 4.15rem); line-height: 1.02; letter-spacing: -0.005em; margin: 0; white-space: nowrap; }
+.mt-x { color: var(--royal); }
+.mt-j { color: var(--navy); }
+.masthead-rule { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 12px auto 8px; max-width: 720px; }
+.masthead-rule i { flex: 1; height: 2px; background: linear-gradient(90deg, rgba(220, 38, 38, 0), var(--xred)); }
+.masthead-rule i:last-child { background: linear-gradient(90deg, var(--xred), rgba(220, 38, 38, 0)); }
+.masthead-rule b { color: var(--xred); font-size: 11px; line-height: 1; transform: translateY(-1px); }
+.masthead-home .masthead-kr { font-family: var(--serif); font-weight: 700; font-size: clamp(1.02rem, 2.2vw, 1.36rem); letter-spacing: .34em; color: var(--navy); margin-top: 0; text-indent: .34em; }
+.masthead-home::after { margin-top: 14px; }
+.brand-compact .en { color: var(--royal); }
+.masthead-inner { border-top-color: var(--navy); }
+@media (max-width: 560px) {
+  .masthead-brandrow { flex-direction: column; gap: 6px; margin-top: 6px; }
+  .masthead-symbol { height: 46px; }
+  .masthead-home .masthead-title { font-size: clamp(1.55rem, 7.1vw, 2.1rem); }
+  .masthead-rule { margin: 10px auto 6px; max-width: 300px; }
+  .masthead-home .masthead-issue { font-size: 11px; letter-spacing: .22em; }
+  .masthead-home::after { margin-top: 10px; }
+}
+
+.grid-2.align-start { align-items: start; }
