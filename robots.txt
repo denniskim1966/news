@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://denniskim1966.github.io/news/sitemap.xml
