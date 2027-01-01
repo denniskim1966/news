@@ -131,12 +131,40 @@
   /* ---------- mobile nav ---------- */
   var nav = document.getElementById('siteNav');
   var toggle = document.querySelector('.nav-toggle');
+  function closeNav() {
+    if (!nav) return;
+    nav.classList.remove('nav-open');
+    if (toggle) toggle.setAttribute('aria-expanded', 'false');
+  }
   if (toggle && nav) {
-    toggle.addEventListener('click', function () {
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
       var open = nav.classList.toggle('nav-open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('nav-open') && e.target.closest && !e.target.closest('.site-nav')) closeNav();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeNav();
+    });
   }
+  /* 모바일 가로 탭 바 — 현재 메뉴가 가운데 보이도록 스크롤 위치 보정 */
+  (function () {
+    function centerActiveTab() {
+      var navList = document.querySelector('.nav-links');
+      var activeTab = navList && navList.querySelector('a.active, a[aria-current="page"]');
+      if (!navList || !activeTab) return;
+      if (navList.scrollWidth > navList.clientWidth + 1) {
+        var r = activeTab.getBoundingClientRect();
+        var lr = navList.getBoundingClientRect();
+        var target = navList.scrollLeft + (r.left - lr.left) - (lr.width - r.width) / 2;
+        navList.scrollLeft = Math.max(0, Math.min(target, navList.scrollWidth - navList.clientWidth));
+      }
+    }
+    centerActiveTab();
+    window.addEventListener('load', centerActiveTab);
+  })();
   document.querySelectorAll('.has-drop > .nav-btn').forEach(function (btn) {
     btn.addEventListener('click', function (e) {
       e.preventDefault();

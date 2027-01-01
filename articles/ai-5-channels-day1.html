@@ -44,14 +44,21 @@
   <div class="container nav-inner">
     <a class="nav-brand" href="../index.html">Xentra CEO Journal</a>
     <ul class="nav-links">
-      <li><a href="../support.html">기업지원 <span class="nav-badge">NEW</span></a></li><li><a href="../briefing.html">경영·리스크</a></li><li><a href="../ai.html" class="active">AI 소식</a></li><li><a href="../life.html">건강·라이프</a></li><li><a href="../memories.html">감성·옛추억</a></li><li><a href="../history.html">역사이야기</a></li><li><a href="../global.html">지구촌 이야기</a></li>
+      <li><a href="../support.html">기업지원 <span class="nav-badge">NEW</span></a></li><li><a href="../briefing.html">경영·리스크</a></li><li><a href="../ai.html" class="active" aria-current="page">AI 소식</a></li><li><a href="../life.html">건강·라이프</a></li><li><a href="../memories.html">감성·옛추억</a></li><li><a href="../history.html">역사이야기</a></li><li><a href="../global.html">지구촌 이야기</a></li>
     </ul>
     <a class="nav-about" href="../about.html">매체 소개</a>
     <button type="button" class="search-open-btn" data-search-open aria-label="기사 검색">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
       검색
     </button>
-    <button type="button" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button type="button" class="nav-toggle" aria-label="전체 메뉴 열기" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="mobile-menu" id="mobileMenu" aria-label="전체 메뉴">
+      <div class="mobile-menu-head">전체 메뉴</div>
+      <ul>
+        <li><a href="../support.html">기업지원 <span class="nav-badge">NEW</span></a></li><li><a href="../briefing.html">경영·리스크</a></li><li><a href="../ai.html" class="active" aria-current="page">AI 소식</a></li><li><a href="../life.html">건강·라이프</a></li><li><a href="../memories.html">감성·옛추억</a></li><li><a href="../history.html">역사이야기</a></li><li><a href="../global.html">지구촌 이야기</a></li>
+        <li><a class="mobile-menu-about" href="../about.html">매체 소개</a></li>
+      </ul>
+    </div>
   </div>
 </nav>
 <main id="main">
