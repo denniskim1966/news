@@ -20,13 +20,13 @@
     },
     {
       t: '대한항공 400회+ 탑승자가 실제로 쓰는 공항·마일리지 팁 5가지',
-      k: '해외 방문 이야기', s: 'global', u: 'articles/million-miler-tips5.html', i: 'assets/img/thumb_millionmiles.jpg',
+      k: '지구촌 이야기', s: 'global', u: 'articles/million-miler-tips5.html', i: 'assets/img/thumb_millionmiles.jpg',
       d: '세계 도시의 공항과 사람들 사이에서 몸에 익힌 다섯 가지 — 게이트 확인, 마일리지 타이밍, 기내 파우치, 환승 수하물 동선, 현지 인터넷·지도.',
       w: '대한항공 400회 밀리언마일러 마일리지 공항 게이트 환승 수하물 여행 팁 세계로 여행하는 이야기 OBC Xentra Express 젠트라익스프레스 긴급특송'
     },
     {
       t: '5060 대표가 AI 팀과 0원으로 하루 만에 유튜브 5채널을 연 기록',
-      k: '기업경영 · AI 실무', s: 'briefing', u: 'articles/ai-5-channels-day1.html', i: 'assets/img/ceo_ai_office.jpg',
+      k: 'AI 소식', s: 'ai', u: 'articles/ai-5-channels-day1.html', i: 'assets/img/ceo_ai_office.jpg',
       d: '2027년 새해 첫날, 다섯 개 채널의 첫 영상 일곱 편이 공개됐습니다. 기획·원고·슬라이드·음성·자막·검수를 AI 팀과 함께한 하루의 기록.',
       w: 'AI 유튜브 5채널 유튜브 개설 0원 자동화 쇼츠 경제 인사이트 100만 마일 여행기 드라마 이슈톡 밤의 민담 스릴러 디지탈AI 세상'
     },
@@ -73,14 +73,14 @@
       w: '기업경영 경제 세무 법 정책 안전보건 위험성평가 물류비 AI'
     },
     {
-      t: '해외 방문 이야기 — 세계로 여행하는 이야기',
-      k: '해외 방문 이야기', s: 'global', u: 'global.html', i: 'assets/img/ceo_cargo.jpg',
+      t: '지구촌 이야기 — 세계로 여행하는 이야기',
+      k: '지구촌 이야기', s: 'global', u: 'global.html', i: 'assets/img/ceo_cargo.jpg',
       d: '대한항공 400회+ 밀리언마일러가 들려주는 세계 도시·공항·사람 이야기와 Xentra Express 젠트라익스프레스의 글로벌 긴급 핸드캐리(OBC) 현장.',
-      w: '해외 방문 이야기 세계로 여행하는 이야기 글로벌 OBC 핸드캐리 국제긴급특송 Xentra Express 젠트라익스프레스 항공 화물 밀리언마일러 여행'
+      w: '지구촌 이야기 세계로 여행하는 이야기 글로벌 OBC 핸드캐리 국제긴급특송 Xentra Express 젠트라익스프레스 항공 화물 밀리언마일러 여행'
     },
     {
-      t: 'AI 실무·0원 자동화 — 대표가 직접 쓰는 AI',
-      k: '기업경영 · AI 실무', s: 'briefing', u: 'ai.html', i: 'assets/img/ceo_ai_office.jpg',
+      t: 'AI 소식 — 대표가 직접 쓰는 AI·0원 자동화',
+      k: 'AI 소식', s: 'ai', u: 'ai.html', i: 'assets/img/ceo_ai_office.jpg',
       d: '외주 없이, 추가 지출 없이 대표가 직접 운영하는 AI 콘텐츠·업무 자동화 기록.',
       w: 'AI 실무 자동화 0원 유튜브 콘텐츠 제작 블로그 SNS 생산성'
     },
@@ -176,7 +176,7 @@
 
   var SECTIONS = [
     ['all', '전체'], ['support', '기업지원'], ['briefing', '기업경영'], ['risk', '리스크관리'],
-    ['memories', '감성·옛추억'], ['history', '역사이야기'], ['global', '해외 방문 이야기'], ['about', '매체 소개']
+    ['ai', 'AI 소식'], ['memories', '감성·옛추억'], ['history', '역사이야기'], ['global', '지구촌 이야기'], ['about', '매체 소개']
   ];
   SECTIONS.forEach(function (s) {
     var b = document.createElement('button');
