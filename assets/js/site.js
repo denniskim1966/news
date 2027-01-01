@@ -8,7 +8,7 @@
   var INDEX = [
     {
       t: '2027년 1월 1일부터 달라지는 1인 사업자·중소기업 필수 체크 5가지',
-      k: '기업경영', s: 'briefing', u: 'articles/2027-ceo-check5.html', i: 'assets/img/ceo_safety.jpg',
+      k: '경영·리스크', s: 'briefing', u: 'articles/2027-ceo-check5.html', i: 'assets/img/ceo_safety.jpg',
       d: '위험성평가 과태료 1,000만 원, 4월 28일 사망사고 과징금, GPU 3,072장 공모, R&D 39조 4천억, 네이버·쿠팡 물류비 인하.',
       w: '위험성평가 과태료 산업안전보건법 사망사고 과징금 GPU 3,072 공모 과기정통부 R&D 39조 4천억 AI 데이터센터 특별법 네이버 N배송 쿠팡 로켓그로스 물류비 절감 2027 새해 제도 시행'
     },
@@ -50,15 +50,21 @@
     },
     {
       t: '리스크관리 — 2027년 1월 CEO 리스크 체크포인트',
-      k: '리스크관리', s: 'risk', u: 'risk.html', i: 'assets/img/ceo_safety.jpg',
+      k: '경영·리스크', s: 'briefing', u: 'risk.html', i: 'assets/img/ceo_safety.jpg',
       d: '산재 사망 공표 기준 연 2명→1명, 고용보험 월 보수 80만 원 기준, 프리랜서 원천징수 3.3%→2.2%와 예외 직군. 그리고 CEO 리스크 체크 3문항.',
       w: '리스크관리 중대재해 산업안전 시행령 공표 기준 고용보험 80만 원 최저임금 10,700 프리랜서 원천징수 2.2 3.3 절세 세무 노무 체크리스트'
     },
     {
+      t: '건강·라이프 — 40~60대 CEO의 컨디션·요리·취미·주말 쉼표',
+      k: '건강·라이프', s: 'life', u: 'life.html', i: 'assets/img/column_coffee.jpg',
+      d: '매주 토요일, 네 갈래의 연재 예고 — 40~60대 CEO의 컨디션(건강), 전국 길 위에서 만난 한 끼(요리·맛집), 주말의 라운딩과 취미(골프), 토요일 아침의 잠깐 쉼표.',
+      w: '건강 라이프 컨디션 요리 맛집 노포 집밥 레시피 골프 라운딩 취미 낚시 등산 서예 주말 쉼표 토요일 산책 습관 제철'
+    },
+    {
       t: '감성·옛추억 — 그 시절, 한 장의 기억',
       k: '감성·옛추억', s: 'memories', u: 'memories.html', i: 'assets/img/column_window.jpg',
-      d: '시그니처 코너 「그 시절, 한 장의 기억」, 아침 시 한 편, 그리고 주말 쉼표 · CEO 라이프(건강·요리·맛집·대한민국 구석구석) 연재 예고.',
-      w: '감성 옛추억 그 시절 한 장의 기억 아침 시 추억 주말 쉼표 CEO 라이프 건강 요리 맛집 대한민국 구석구석 노포 여행지 걷기'
+      d: '시그니처 코너 「그 시절, 한 장의 기억」, 아침 시 한 편, 그리고 창간 칼럼.',
+      w: '감성 옛추억 그 시절 한 장의 기억 아침 시 추억 사진 향수'
     },
     {
       t: '역사이야기 — 기업사·한국 현대사·인문 리더십',
@@ -67,10 +73,10 @@
       w: '역사이야기 기업사 한국 현대사 인문 리더십 경부고속도로 경제개발 5개년 훈민정음 목민심서 난중일기 삼성 현대 포항제철'
     },
     {
-      t: '기업경영 — 경제·세무·법·정책과 AI 실무',
-      k: '기업경영', s: 'briefing', u: 'briefing.html', i: 'assets/img/morning_laptop.jpg',
-      d: '대표님이 오늘 확인해야 할 법령·제도 변화와 세무·물류·노무, 그리고 대표가 직접 쓰는 AI 실무.',
-      w: '기업경영 경제 세무 법 정책 안전보건 위험성평가 물류비 AI'
+      t: '경영·리스크 — 경제·세무·법·정책과 리스크 체크포인트',
+      k: '경영·리스크', s: 'briefing', u: 'briefing.html', i: 'assets/img/morning_laptop.jpg',
+      d: '대표님이 오늘 확인해야 할 법령·제도 변화와 세무·물류·노무, 그리고 리스크관리 핵심 체크포인트 3문항.',
+      w: '경영 리스크 경제 세무 법 정책 안전보건 위험성평가 물류비 체크포인트 과징금 원천징수 고용보험'
     },
     {
       t: '지구촌 이야기 — 세계로 여행하는 이야기',
@@ -93,7 +99,7 @@
     {
       t: '매체 소개 · 발행인 김동순 (Dennis Kim)',
       k: '매체 소개', s: 'about', u: 'about.html', i: 'assets/img/business_journey.jpg',
-      d: 'Xentra CEO Journal · 젠트라 CEO 저널의 여섯 기둥, 편집 원칙, 발행인 소개, 브랜드·연락처와 유튜브 5채널.',
+      d: 'Xentra CEO Journal · 젠트라 CEO 저널의 일곱 섹션, 편집 원칙, 발행인 소개, 브랜드·연락처와 유튜브 5채널.',
       w: '매체 소개 발행인 김동순 Dennis Kim Xentra C&A Partners 젠트라씨앤에이파트너스 Xentra Express 웹명함 연락처'
     },
     {
@@ -175,8 +181,8 @@
   var currentSection = 'all';
 
   var SECTIONS = [
-    ['all', '전체'], ['support', '기업지원'], ['briefing', '기업경영'], ['risk', '리스크관리'],
-    ['ai', 'AI 소식'], ['memories', '감성·옛추억'], ['history', '역사이야기'], ['global', '지구촌 이야기'], ['about', '매체 소개']
+    ['all', '전체'], ['support', '기업지원'], ['briefing', '경영·리스크'],
+    ['ai', 'AI 소식'], ['life', '건강·라이프'], ['memories', '감성·옛추억'], ['history', '역사이야기'], ['global', '지구촌 이야기'], ['about', '매체 소개']
   ];
   SECTIONS.forEach(function (s) {
     var b = document.createElement('button');

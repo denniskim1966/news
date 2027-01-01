@@ -669,3 +669,16 @@ figcaption { font-size: 12.5px; color: var(--muted); margin-top: 8px; line-heigh
   .sunrise-banner .sb-poem .sb-sign { margin-top: 12px; font-size: .86rem; }
   .sunrise-banner .sb-credit { left: 0; right: 0; text-align: center; bottom: 14px; font-size: 11px; }
 }
+
+/* ---------- 최종 7개 메뉴 개편 — 건강·라이프 (life.html) · 4칸 카드 ---------- */
+.weekend-grid.four { grid-template-columns: repeat(4, 1fr); }
+.life-detail h3 { font-family: var(--serif); font-size: 1.22rem; margin: 6px 0 8px; color: var(--navy); line-height: 1.45; letter-spacing: -0.02em; }
+.life-detail p { font-size: 15px; color: var(--ink-soft); line-height: 1.8; margin: 0 0 10px; }
+.life-detail .principles li { font-size: 14.5px; }
+.life-detail .wk-note { margin-top: 8px; }
+@media (max-width: 1024px) {
+  .weekend-grid.four { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .weekend-grid.four { grid-template-columns: 1fr; }
+}
